@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/namrata/Assignment%20of%20fork.c" added="2025-09-14T06:27:20.371585Z" modified="2025-10-06T09:19:32.872541Z" visited="2025-09-14T06:27:20.371587Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-06T09:19:32.872539Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/add.sh" added="2025-10-03T10:05:14.851001Z" modified="2025-10-06T09:14:45.670603Z" visited="2025-10-03T10:05:14.851002Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-06T09:14:45.670602Z" count="16"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;vim %F&apos;" modified="2025-10-05T07:30:14.214782Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/fork_4.c" added="2025-10-05T06:52:58.943259Z" modified="2025-10-05T09:23:17.372684Z" visited="2025-10-05T06:52:58.943261Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-05T09:23:17.372683Z" count="4"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;vim %F&apos;" modified="2025-10-05T07:30:20.140101Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/fork_3.c" added="2025-10-05T07:32:31.060217Z" modified="2025-10-05T09:20:25.284069Z" visited="2025-10-05T07:32:31.060220Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-05T09:20:25.284068Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/fork_2.c" added="2025-10-05T07:34:00.956081Z" modified="2026-07-17T06:19:48.917519Z" visited="2025-10-05T07:34:00.956083Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-17T06:19:48.917517Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/fork_1.c" added="2025-10-05T07:37:24.894713Z" modified="2025-10-05T09:14:19.559427Z" visited="2025-10-05T07:37:24.894716Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-05T09:14:19.559425Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/address-book.txt" added="2025-10-05T08:48:03.496324Z" modified="2025-10-06T09:18:49.353914Z" visited="2025-10-05T08:48:03.496326Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-06T09:18:49.353912Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/assignmentno%5B3%5D.c" added="2025-10-06T00:59:09.920191Z" modified="2025-10-06T09:19:38.121779Z" visited="2025-10-06T00:59:09.920192Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-06T09:19:38.121778Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/assignmentno%5B4%5D.c" added="2025-10-06T01:55:11.927500Z" modified="2025-10-06T09:49:32.820966Z" visited="2025-10-06T01:55:11.927502Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-10-06T09:49:32.820964Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/ass4.c" added="2025-10-06T09:45:11.128253Z" modified="2025-12-09T05:46:29.347972Z" visited="2025-10-06T09:45:11.128255Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2025-12-09T05:46:29.347970Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/OOPS/Student.java" added="2026-01-27T11:13:52.668884Z" modified="2026-02-03T10:43:56.290092Z" visited="2026-01-27T11:13:52.668887Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-java"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-02-03T10:43:56.290091Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/OOPS/Adder.java" added="2026-02-03T10:44:18.596364Z" modified="2026-02-03T12:02:49.362520Z" visited="2026-02-03T10:44:18.596366Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-java"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-02-03T12:02:49.362496Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/Untitled%20Document%201" added="2026-07-17T06:00:33.835772Z" modified="2026-07-17T06:11:07.436443Z" visited="2026-07-17T06:00:33.835774Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-17T06:11:07.436439Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/server.c" added="2026-07-17T06:19:56.025269Z" modified="2026-07-19T03:55:58.656319Z" visited="2026-07-17T06:19:56.025270Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-19T03:55:58.656317Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/client.c" added="2026-07-17T06:20:00.309982Z" modified="2026-07-17T06:24:06.745928Z" visited="2026-07-17T06:20:00.309983Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-17T06:24:06.745925Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/client.c" added="2026-07-19T04:09:34.564286Z" modified="2026-12-07T22:06:49.494047Z" visited="2026-07-19T04:09:34.564288Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:06:49.494044Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/UDP_client.c" added="2026-07-19T04:23:25.780699Z" modified="2026-07-24T03:50:11.932195Z" visited="2026-07-19T04:23:25.780701Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T03:50:11.932193Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/UDP_server.c" added="2026-07-19T04:23:37.042958Z" modified="2026-08-21T05:09:19.915023Z" visited="2026-07-19T04:23:37.042959Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-21T05:09:19.915021Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/simple_calculator.c" added="2026-07-24T05:15:12.423201Z" modified="2026-11-23T10:50:52.780177Z" visited="2026-07-24T05:15:12.423203Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-23T10:50:52.780174Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/simple_calculator_client.c" added="2026-07-24T05:16:07.665659Z" modified="2026-07-31T06:00:31.689005Z" visited="2026-07-24T05:16:07.665660Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-31T06:00:31.689003Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/dss_client.c" added="2026-08-14T03:33:58.927860Z" modified="2026-12-07T22:48:43.779558Z" visited="2026-08-14T03:33:58.927862Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:48:43.779556Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/dss_server.c" added="2026-08-14T03:35:06.485326Z" modified="2026-12-07T22:48:53.437304Z" visited="2026-08-14T03:35:06.485327Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:48:53.437299Z" count="12"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/FSS_client.c" added="2026-08-21T05:09:40.687664Z" modified="2026-12-07T22:43:30.499373Z" visited="2026-08-21T05:09:40.687666Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:43:30.499370Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/FSS_server.c" added="2026-08-21T05:10:06.320209Z" modified="2026-12-07T22:43:34.855564Z" visited="2026-08-21T05:10:06.320210Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:43:34.855562Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/bit_stuffing_server.c" added="2026-09-03T13:24:07.752838Z" modified="2026-09-16T13:53:02.931170Z" visited="2026-09-03T13:24:07.752840Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-09-16T13:53:02.931166Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/bit_stuffing_client.c" added="2026-09-03T13:24:42.014739Z" modified="2026-09-16T13:53:08.629198Z" visited="2026-09-03T13:24:42.014740Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-09-16T13:53:08.629195Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/byte_count_server.c" added="2026-09-03T13:29:58.876861Z" modified="2026-12-08T00:50:00.326501Z" visited="2026-09-03T13:29:58.876862Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:50:00.326499Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/byte_count_client.c" added="2026-09-03T13:30:24.669469Z" modified="2026-12-08T00:46:01.543782Z" visited="2026-09-03T13:30:24.669471Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:46:01.543780Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/byte_stuffing_server.c" added="2026-09-03T13:34:49.573017Z" modified="2026-12-08T00:50:17.119638Z" visited="2026-09-03T13:34:49.573019Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:50:17.119636Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/byte_stuffing_client.c" added="2026-09-03T13:35:11.913240Z" modified="2026-12-08T00:49:57.410177Z" visited="2026-09-03T13:35:11.913242Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:49:57.410176Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/byte_stuffing_server" added="2026-09-03T16:05:09.172575Z" modified="2026-09-16T13:52:56.164318Z" visited="2026-09-03T16:05:09.172576Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-09-16T13:52:56.164315Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/stop_wait_recevier.c" added="2026-09-03T16:05:29.371131Z" modified="2026-11-22T23:02:59.130684Z" visited="2026-09-03T16:05:29.371132Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-22T23:02:59.130680Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/stop_wait_client.c" added="2026-09-03T16:06:03.558595Z" modified="2026-11-22T23:02:51.604217Z" visited="2026-09-03T16:06:03.558596Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-22T23:02:51.604215Z" count="12"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/Stop_wait_ARQ_client.c" added="2026-09-03T16:34:04.899080Z" modified="2026-11-22T23:11:23.740530Z" visited="2026-09-03T16:34:04.899082Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-22T23:11:23.740528Z" count="17"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/Stop_wait_ARQ_server.c" added="2026-09-03T16:34:46.663580Z" modified="2026-11-22T23:11:29.898118Z" visited="2026-09-03T16:34:46.663581Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-22T23:11:29.898116Z" count="16"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/slide_window_server.c" added="2026-09-03T17:32:22.374406Z" modified="2026-12-07T22:58:41.666965Z" visited="2026-09-03T17:32:22.374408Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:58:41.666962Z" count="25"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/slide_window_client.c" added="2026-09-03T17:34:54.271175Z" modified="2026-12-08T04:36:41.626777Z" visited="2026-09-03T17:34:54.271176Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T04:36:41.626775Z" count="26"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/go_back_server.c" added="2026-09-04T03:38:20.594779Z" modified="2026-12-07T22:38:20.600871Z" visited="2026-09-04T03:38:20.594781Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:38:20.600868Z" count="18"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/go_back_client.c" added="2026-09-04T03:38:35.207917Z" modified="2026-12-07T22:38:11.608738Z" visited="2026-09-04T03:38:35.207918Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:38:11.608734Z" count="19"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/selective_repeat_server.c" added="2026-09-04T03:40:54.272392Z" modified="2026-12-07T22:41:32.769157Z" visited="2026-09-04T03:40:54.272394Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:41:32.769155Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/selective_repeat_client.c" added="2026-09-04T03:41:22.433655Z" modified="2026-12-07T22:41:21.262710Z" visited="2026-09-04T03:41:22.433656Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:41:21.262708Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/crc_client.c" added="2026-09-14T07:33:22.902841Z" modified="2026-12-07T22:11:42.568706Z" visited="2026-09-14T07:33:22.902842Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:11:42.568702Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/crc_server.c" added="2026-09-14T07:33:33.374186Z" modified="2026-12-07T22:11:47.006424Z" visited="2026-09-14T07:33:33.374188Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:11:47.006422Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/hamming_client.c" added="2026-09-14T09:15:10.403321Z" modified="2026-12-07T22:17:56.378974Z" visited="2026-09-14T09:15:10.403322Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:17:56.378971Z" count="16"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/hamming_server.c" added="2026-09-14T09:15:23.350997Z" modified="2026-12-07T22:17:59.628855Z" visited="2026-09-14T09:15:23.350999Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:17:59.628853Z" count="18"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/ip_server.c" added="2026-10-05T09:37:56.324388Z" modified="2026-10-05T09:48:27.295597Z" visited="2026-10-05T09:37:56.324390Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-10-05T09:48:27.295595Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/ip_client.c" added="2026-10-05T09:38:10.431748Z" modified="2026-10-05T09:48:48.549771Z" visited="2026-10-05T09:38:10.431749Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-10-05T09:48:48.549769Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/var_subnet.c" added="2026-10-23T03:38:07.978080Z" modified="2026-10-23T03:38:07.978089Z" visited="2026-10-23T03:38:07.978082Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-10-23T03:38:07.978085Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/var_subnet_client.c" added="2026-10-23T03:39:33.701779Z" modified="2026-12-07T23:32:13.071307Z" visited="2026-10-23T03:39:33.701780Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:32:13.071304Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/var_subnet_server.c" added="2026-10-23T03:40:28.076079Z" modified="2026-12-07T23:31:53.839068Z" visited="2026-10-23T03:40:28.076081Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:31:53.839063Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/fix_subnet_clinet.c" added="2026-10-23T03:49:30.500246Z" modified="2026-12-07T23:20:57.275336Z" visited="2026-10-23T03:49:30.500247Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:20:57.275332Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/fix_subnet_server.c" added="2026-10-23T03:49:48.965937Z" modified="2026-12-07T23:20:49.566189Z" visited="2026-10-23T03:49:48.965938Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:20:49.566186Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/dij_client.c" added="2026-10-28T01:36:45.565262Z" modified="2026-12-08T04:36:18.247152Z" visited="2026-10-28T01:36:45.565264Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T04:36:18.247147Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/dij_server.c" added="2026-10-28T01:37:07.183428Z" modified="2026-12-08T00:27:24.322486Z" visited="2026-10-28T01:37:07.183429Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:27:24.322482Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/bell_client.c" added="2026-10-28T01:38:28.357370Z" modified="2026-12-08T00:12:35.087012Z" visited="2026-10-28T01:38:28.357371Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:12:35.087009Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/bell_server.c" added="2026-10-28T01:38:37.888014Z" modified="2026-11-23T11:13:12.292948Z" visited="2026-10-28T01:38:37.888015Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-23T11:13:12.292944Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/CN_assignment/server.c" added="2026-11-23T11:00:49.302968Z" modified="2026-12-07T22:07:31.442815Z" visited="2026-11-23T11:00:49.302968Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:07:31.442813Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/bell_server" added="2026-11-23T11:12:49.117517Z" modified="2026-11-23T11:12:50.001981Z" visited="2026-11-23T11:12:49.117519Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-23T11:12:50.001978Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/dij_server" added="2026-11-23T11:14:57.165568Z" modified="2026-11-23T11:14:57.929955Z" visited="2026-11-23T11:14:57.165570Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-23T11:14:57.929952Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/selective_repeat_client" added="2026-11-24T04:43:12.165266Z" modified="2026-11-24T04:43:12.977472Z" visited="2026-11-24T04:43:12.165267Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-11-24T04:43:12.977470Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/crc_both_client.c" added="2026-12-07T22:14:01.773833Z" modified="2026-12-07T22:14:02.095939Z" visited="2026-12-07T22:14:01.773834Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:14:02.095937Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/crc_both_server.c" added="2026-12-07T22:14:32.405904Z" modified="2026-12-07T22:14:32.728586Z" visited="2026-12-07T22:14:32.405906Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:14:32.728583Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/hamming_both_client.c" added="2026-12-07T22:19:27.445624Z" modified="2026-12-07T22:24:33.912608Z" visited="2026-12-07T22:19:27.445625Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:24:33.912605Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/hamming_both_server.c" added="2026-12-07T22:19:52.920307Z" modified="2026-12-07T22:24:46.433453Z" visited="2026-12-07T22:19:52.920309Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T22:24:46.433450Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/1_bit_sliding.c" added="2026-12-07T23:00:22.890161Z" modified="2026-12-07T23:00:30.448830Z" visited="2026-12-07T23:00:22.890163Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:00:30.448826Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/1_bit_sliding_client.c" added="2026-12-07T23:00:41.636925Z" modified="2026-12-08T00:14:44.838814Z" visited="2026-12-07T23:00:41.636927Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:14:44.838810Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/1_bit_sliding_server.c" added="2026-12-07T23:01:12.016509Z" modified="2026-12-07T23:01:12.356961Z" visited="2026-12-07T23:01:12.016511Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:01:12.356958Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/hello_server.c" added="2026-12-07T23:34:27.231632Z" modified="2026-12-07T23:35:38.917656Z" visited="2026-12-07T23:34:27.231634Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:35:38.917654Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/hello_client.c" added="2026-12-07T23:34:41.913698Z" modified="2026-12-07T23:34:42.299826Z" visited="2026-12-07T23:34:41.913700Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:34:42.299823Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/file_transfer/client.c" added="2026-12-07T23:46:25.200956Z" modified="2026-12-07T23:53:32.640896Z" visited="2026-12-07T23:46:25.200958Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:53:32.640892Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/file_transfer/server.c" added="2026-12-07T23:46:29.480420Z" modified="2026-12-07T23:53:22.960384Z" visited="2026-12-07T23:46:29.480421Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-07T23:53:22.960379Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/Assign-10/file_receiver.c" added="2026-12-08T00:01:56.956387Z" modified="2026-12-08T00:12:24.768954Z" visited="2026-12-08T00:01:56.956389Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:12:24.768950Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/Assign-10/file_sender.c" added="2026-12-08T00:02:01.642971Z" modified="2026-12-08T04:36:31.078689Z" visited="2026-12-08T00:02:01.642972Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T04:36:31.078687Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/routing/client.c" added="2026-12-08T00:15:08.192276Z" modified="2026-12-08T00:15:34.281971Z" visited="2026-12-08T00:15:08.192277Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zerosize"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:15:34.281968Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/routing/server.c" added="2026-12-08T00:15:12.977570Z" modified="2026-12-08T00:15:25.185438Z" visited="2026-12-08T00:15:12.977571Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zerosize"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T00:15:25.185433Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/namrata/q2/client.c" added="2026-12-08T01:06:31.603586Z" modified="2026-12-08T01:06:31.643505Z" visited="2026-12-08T01:06:31.603587Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-12-08T01:06:31.643503Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
