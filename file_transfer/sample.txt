@@ -1,0 +1,11 @@
+Hello! This is a sample text file for TCP socket programming.
+
+This file is used to test file transfer over a wired network.
+
+TCP provides reliable and ordered data transmission between the client and server.
+
+The client sends this text file to the server using a TCP connection.
+
+The server receives the file and saves it as received_sample.txt.
+
+File Transfer Successful!
